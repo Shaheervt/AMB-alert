@@ -26,7 +26,7 @@ class RoleRedirector extends StatelessWidget {
         }
 
         if (snapshot.hasError) {
-          return const Center(child: Text('An error occurred.'));
+          return Center(child: Text('Error: ${snapshot.error}'));
         }
 
         if (!snapshot.hasData || !snapshot.data!.exists) {
